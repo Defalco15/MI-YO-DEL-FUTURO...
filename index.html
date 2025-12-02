@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url('https://thumbs.dreamstime.com/b/white-snowflake-black-simple-seamless-pattern-abstract-wallpaper-wrapping-decoration-symbol-winter-merry-christmas-white-131909027.jpg');
+      background-size: cover;
+      background-position: center;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100%;
+      background: rgba(180, 0, 0, 0.8);
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 8px rgb(0, 0, 0);
+      position: relative;
+    }
+
+    .logo {
+      width: 70px;
+      height: auto;
+      position: absolute;
+      left: 15px;
+    }
+
+    h1 {
+      color: white;
+      margin: 0;
+      text-shadow: 2px 2px 4px black;
+      font-size: 24px;
+    }
+
+    .info-rect {
+      text-align: center;
+      width: 90%;
+      max-width: 600px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 8px rgb(0, 0, 0);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 15px;
+      width: 90%;
+      max-width: 600px;
+    }
+
+    .item {
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 15px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgb(0, 0, 0);
+    }
+
+    .item img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgb(0, 0, 0);
+    }
+
+    .price {
+      font-weight: bold;
+      color: green;
+    }
+
+    @media (min-width: 700px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQXes09FNQwnLaobLJiLC9GTPa7ypidKvVig&s" class="logo" alt="Logo" />
+    <h1>MI YO DEL FUTURO</h1>
+  </header>
+
+  <div class="info-rect">
+    <p><b>Crear una experiencia interactiva y emotiva que invite a los estudiantes a reflexionar sobre su crecimiento personal, metas y bienestar emocional, mediante la escritura de una carta a su yo futuro y la creación de un espacio navideño simbólico.</b></p>
+  </div>
+
+  <div class="grid">
+
+    <div class="item">
+      <img src="https://fabricaderegalos.com.ec/wp-content/uploads/2022/12/vino-compelta.jpg" alt=""/>
+      <p><b>CAJA #1</b></p>
+      <p>CHOCOLATE, NUECES, BEBIDA.</p>
+      <p class="price">$3.00</p>
+    </div>
+
+    <div class="item">
+      <img src="https://i5.walmartimages.com/asr/47ac1e82-d142-48d0-ba21-6248ad5cdda9.2bcf7df8e89533691075b579def12058.jpeg" alt="" />
+      <p><b>CAJA #2</b></p>
+      <p>ENVASE, VELA, GALLETA.</p>
+      <p class="price">$2.00</p>
+    </div>
+
+    <div class="item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiVegOz2U_Nwo_ULV3AI__NL74EZ_CED_wtw&s" alt=""/>
+      <p><b>COLOR BLANCO</b></p>
+      <p>Pureza, paz y espiritualidad.</p>
+    </div>
+
+    <div class="item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiOPDdv2RaRdq08b4kAQHAkF9yu_ulHlF6sQ&s" alt="" />
+      <p><b>COLOR AZUL</b></p>
+      <p>Tranquilidad, calma y sanación emocional.</p>
+    </div>
+
+    <div class="item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMYeMpR2czkDr_hF89tN04iKd7cSVsPw4cpA&s" alt="" />
+      <p><b>COLOR VERDE</b></p>
+      <p>Prosperidad, salud y esperanza.</p>
+    </div>
+
+    <div class="item">
+      <img src="https://thumbs.dreamstime.com/b/vela-encendida-con-el-fondo-anaranjado-104378356.jpg" alt="" />
+      <p><b>COLOR NARANJA</b></p>
+      <p>Energía, motivación y cambio positivo.</p>
+    </div>
+
+    <div class="item">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBglOGbt-QX7VGsQv6gyNNm-74_jSagfkBMw&s" alt="" />
+      <p><b>COLOR AMARILLO</b></p>
+      <p>Claridad mental, éxito y creatividad.</p>
+    </div>
+
+    <div class="item">
+      <img src="https://img.freepik.com/fotos-premium/fondo-rojo-vela-roja-encendida-concepto-relacion-romantica_94064-9419.jpg" alt="" />
+      <p><b>COLOR ROJO</b></p>
+      <p>Amor, pasión y fuerza.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
